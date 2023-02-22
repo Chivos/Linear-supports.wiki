@@ -4,7 +4,22 @@ There is non real installation process at this time. Just copy this repo and run
 `python launcher.py`
 Make sure that the folders containing scripts and data are in the same folder than launcher.py.
 
-## Thoughts on criterias
+Dependancies required are : 
+* sectionproperties, for geometric properties and stress calculation
+* PySimpleGUI, for user interfance
+* texttable, for printing ASCII table in the terminal. Trying others options like prettytable or rich as a replacement
+
+## Qualification
+This program isn't provided with guarantee on results, or perfect compliance with design code. Use at your own risks.
+Some checks were done by comparison with results provided by external software, as RSTAB with ASD module.
+
+## Information about criterias implementation
+### U channel sections
+Bending stress limit for U channels may be lower that limit.
+
+### Compression and bending
+This cumulative criteria is checked even if axial stress is tension. In this case, axial stress is set at zero.
+The background idea is to check sum of bending compression stress about the x and y axis. In case of non double symmetrical sections, the postitive stress due to bending may not be equal to the negative stress in bending.
 
 # Code structure
 ### launcher.py
