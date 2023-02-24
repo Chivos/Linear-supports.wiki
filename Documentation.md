@@ -7,7 +7,7 @@ Make sure that the folders containing scripts and data are in the same folder th
 Dependancies required are : 
 * sectionproperties, for geometric properties and stress calculation
 * PySimpleGUI, for user interfance
-* texttable, for printing ASCII table in the terminal. Trying others options like prettytable or rich as a replacement
+* rich, for printing ASCII table in the terminal
 
 ## Qualification
 This program isn't provided with guarantee on results, or perfect compliance with design code. Use at your own risks.
