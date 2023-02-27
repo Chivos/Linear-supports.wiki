@@ -24,6 +24,10 @@ This cumulative criteria is checked even if axial stress is tension. In this cas
 The background idea is to check sum of bending compression stress about the x and y axis. In case of non double symmetrical sections, the postitive stress due to bending may not be equal to the negative stress in bending.
 
 # Code structure
+
+Code isn't well written. It's a personnal project, made to learn Python while being useful for me.
+Many parts could be re-written in a less idiotic way, but that's not a top priority.
+
 ### launcher.py
 Script creating user interface
 When running the calculation, the subscript solver.py is called twice.
@@ -33,3 +37,8 @@ If signs iteration are checked in the user interface, stresses calculation is pe
 ### solver.py
 
 ### RCCM.py
+
+# Ideas to implement
+* Load external torsor, from a csv file.
+* Improve stress display (colors, text format)
+* Warning when iteration box and plot box are both checked
