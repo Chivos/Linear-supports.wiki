@@ -15,7 +15,9 @@ Some checks were done by comparison with results provided by external software, 
 
 ## Information about criterias implementation
 ### U channel sections
-Bending stress limit for U channels may be lower that limit.
+Bending stress limit for U channels may be lower than the code limitation. Current implementation is at 0.6*Sy for both axis, which is on the safety side.
+A good implementation might be 0.66*Sy, but I want to go deeper before doing this change.
+ASD module for RSTAB seems having a strange behaviour, considering stress limits for double symmetrical sections (with 0.75*Sy on minor axis).
 
 ### Compression and bending
 This cumulative criteria is checked even if axial stress is tension. In this case, axial stress is set at zero.
