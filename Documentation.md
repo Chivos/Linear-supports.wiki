@@ -35,10 +35,19 @@ A first time to calculate section geometric properties. A second time to calcula
 If signs iteration are checked in the user interface, stresses calculation is performed 64 times, with all signs combinaisons possible (without geometric calculation which is time consuming.
 
 ### solver.py
+solver.py contains two functions.
+calcul_geom, called one by the main script (launcher.py) performs a geometric data calculation using sectionproperties. This is done once.
+calcul_contraintes, also called via the main script, performs a stress calculation using sectionproperties, calls the RCCM.py script for stress limits and ratios, and print results.
+This is done once by default values, or 64 times is all signs possible are tested.
+
 
 ### RCCM.py
+RCCM.py contains two functions.
+criteres defines stress limites according to the RCCM rules.
+ratios calculates ratios (stress/limit) for individual sollicitation (tension, bending, ...) and combined sollicitations.
+The two functions returns a dictionnary with the values.
 
 # Ideas to implement
-* Load external torsor, from a csv file.
+* Load external torsor, from a csv file
 * Improve stress display (colors, text format)
 * Warning when iteration box and plot box are both checked
