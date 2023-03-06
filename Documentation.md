@@ -38,7 +38,7 @@ If signs iteration are checked in the user interface, stresses calculation is pe
 solver.py contains two functions.
 calcul_geom, called one by the main script (launcher.py) performs a geometric data calculation using sectionproperties. This is done once.
 calcul_contraintes, also called via the main script, performs a stress calculation using sectionproperties, calls the RCCM.py script for stress limits and ratios, and print results.
-This is done once by default values, or 64 times is all signs possible are tested.
+This is done once by default values, or 64 times if all possible signs are tested.
 
 
 ### RCCM.py
