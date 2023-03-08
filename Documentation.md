@@ -50,4 +50,3 @@ The two functions returns a dictionnary with the values.
 # Ideas to implement
 * Load external torsor, from a csv file
 * Improve stress display (colors, text format)
-* Warning when iteration box and plot box are both checked
