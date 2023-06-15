@@ -53,6 +53,4 @@ ratios calculates ratios (stress/limit) for individual sollicitation (tension, b
 The two functions returns a dictionnary with the values.
 
 # Ideas to implement
-* Load external torsor, from a csv file
-* Improve stress display (colors, text format)
-* Implement dxf section -> Done
+Check issues of the Github repo
