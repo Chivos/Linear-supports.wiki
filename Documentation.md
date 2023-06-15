@@ -13,7 +13,12 @@ Dependancies required are :
 This program isn't provided with guarantee on results, or perfect compliance with design code. Use at your own risks.
 Some checks were done by comparison with results provided by external software, as RSTAB with ASD module.
 
-## Information about criterias implementation
+## Information about stresses and criterias implementation
+### Single angle sections (and all sections with 0 symmetry along geomoetrical axis)
+Bending stress are used seperately for Mx and My bending moments. Maximum ratio is get for each axis, and get summed for traction and bending criteria. However, max stresses aren't located at the same point for the Mx and My bending moment...
+
+Bending stress limit for U channels may be lower than the code limitation. Current implementation is at 0.6*Sy for both axis, which is on the safety side as criteria might be 0.66*Sy.
+
 ### U channel sections
 Bending stress limit for U channels may be lower than the code limitation. Current implementation is at 0.6*Sy for both axis, which is on the safety side.
 A good implementation might be 0.66*Sy, but I want to go deeper before doing this change.
