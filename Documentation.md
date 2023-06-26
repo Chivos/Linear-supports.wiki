@@ -18,6 +18,12 @@ The CSV file must comply with the folloxing rules
 * Columns must follow the order as seen in the GUI (N, Fx, Fy, Mx, My, Mz)
 If the reading of the file is inappropriate, there may be a encoding issue. The csv is read as "utf-8-sig". CSV generated from Excel seems to fit this criteria, and the ";" separator
 
+## Personnal section (dxf)
+It's possible to draw its own section and use it in the app. The drawing must be a dxf file. It's highly recommande to activate the graphical draw of stresses, to check if geometry is understood correctly.
+The drawing must be a closed one. If the section as an hole, you may have to use polylines.
+The RCC-M requires some checkings on the geometry (ratio with lenghts, thickness..) that aren't performed (for any section of the app).
+You may have to calculate by yourself the stress limit (specific provisions for local weakening for instance).
+
 # Qualification
 This program isn't provided with guarantee on results, or perfect compliance with design code. Use at your own risks.
 Some checks were done by comparison with results provided by external software, as RSTAB with ASD module.
