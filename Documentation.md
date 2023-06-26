@@ -9,7 +9,16 @@ Dependancies required are :
 * PySimpleGUI, for user interfance
 * rich, for printing ASCII table in the terminal
 
-## Qualification
+## Using the app
+### External torsor list
+A torsor list in a csv file can be used. The option is greyed when opening the app and is available when the proper checkbox is activated.
+The CSV file must comply with the folloxing rules
+* csv file, with ";" as separator
+* No header, firt row is first torsor
+* Columns must follow the order as seen in the GUI (N, Fx, Fy, Mx, My, Mz)
+If the reading of the file is inappropriate, there may be a encoding issue. The csv is read as "utf-8-sig". CSV generated from Excel seems to fit this criteria, and the ";" separator
+
+# Qualification
 This program isn't provided with guarantee on results, or perfect compliance with design code. Use at your own risks.
 Some checks were done by comparison with results provided by external software, as RSTAB with ASD module.
 
@@ -53,4 +62,4 @@ ratios calculates ratios (stress/limit) for individual sollicitation (tension, b
 The two functions returns a dictionnary with the values.
 
 # Ideas to implement
-Check issues of the Github repo
+See Issues section of this Github repo
