@@ -6,7 +6,7 @@ Make sure that the folders containing scripts and data are in the same folder th
 
 Dependancies required are : 
 * sectionproperties, for geometric properties and stress calculation
-* PySimpleGUI, for user interfance
+* PySimpleGUI, for user interface
 * rich, for printing ASCII table in the terminal
 
 ## Using the app
